@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Draco Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<div class="card">
+<h2>👋 Welcome to Draco</h2>
+<p>Digital Products & SMM Services 🚀</p>
+</div>
+
+<div class="card section active" id="home">
+<h2>🏠 Home</h2>
+<select>
+<option>Instagram Followers</option>
+<option>YouTube Views</option>
+<option>Digital Course</option>
+</select>
+<input placeholder="Paste link / email">
+<button>Buy Service</button>
+<button onclick="showQR()">Add Balance</button>
+<div id="qr"></div>
+</div>
+
+<div class="card section" id="orders">
+<h2>📦 Orders</h2>
+<p>No orders yet</p>
+</div>
+
+<div class="card section" id="tasks">
+<h2>🪙 Task to Earn</h2>
+<button onclick="earn()">Complete Task (+₹10)</button>
+</div>
+
+<div class="card section" id="profile">
+<h2>👤 Profile</h2>
+<p>Balance: ₹<span id="bal">0</span></p>
+</div>
+
+<div class="card">
+<h2>ℹ️ About</h2>
+<p>Draco is a professional digital product & SMM panel platform 🔥</p>
+</div>
+
+</div>
+
+<nav>
+<button onclick="show('home')">🏠</button>
+<button onclick="show('orders')">📦</button>
+<button onclick="show('tasks')">🪙</button>
+<button onclick="show('profile')">👤</button>
+</nav>
+
+<script src="app.js"></script>
+</body>
+</html>

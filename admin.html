@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin Panel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body><script>
+if(localStorage.getItem("draco_admin")!=="yes"){
+  let pass = prompt("Enter Admin Password");
+  if(pass !== "admin123"){
+    location.href="index.html";
+  } else {
+    localStorage.setItem("draco_admin","yes");
+  }
+}
+</script>
+<div class="container">
+<div class="card">
+<h2>👑 Admin Dashboard</h2>
+
+<button>Approve Payments</button>
+<button>Approve Orders</button>
+<button>Add Service</button>
+<button>Add Task</button>
+<button>Remove User</button>
+
+</div>
+</div>
+</body>
+</html>
